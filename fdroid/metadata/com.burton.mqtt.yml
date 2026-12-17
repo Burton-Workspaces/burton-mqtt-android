@@ -1,0 +1,9 @@
+Categories:
+- Connectivity
+CurrentVersionCode: 2147483647
+IssueTracker: https://github.com/Burton-Workspaces/burton-mqtt-android/issues
+License: Unknown
+Name: Burton MQTT
+SourceCode: https://github.com/Burton-Workspaces/burton-mqtt-android
+Summary: Enroll a Shelly Plug Gen4 onto Burton MQTT
+WebSite: https://burton-workspaces.github.io/burton-app-dist/fdroid/repo

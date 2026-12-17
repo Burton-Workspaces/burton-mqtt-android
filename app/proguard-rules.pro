@@ -1,0 +1,4 @@
+-keepattributes SourceFile,LineNumberTable
+-keep class com.burton.mqtt.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
